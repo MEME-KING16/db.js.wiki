@@ -3,7 +3,8 @@
 
 
 ## Opening db
-`db.open("testStore").then(() => {
+`let db = new DB("testDB");
+db.open("testStore").then(() => {
 //do stuff
 }).catch(err => {
     console.error(err);
