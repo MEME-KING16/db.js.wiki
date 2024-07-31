@@ -1,15 +1,15 @@
-# Creating a database
+## Creating a database
 `let db = new DB("testDB");`
 
 
-# Opening db
+## Opening db
 `db.open("testStore").then(() => {
 //do stuff
 }).catch(err => {
     console.error(err);
 });`
 
-# Adding data
+## Adding data
 `let db = new DB("testDB");
 
 db.open("testStore").then(() => {
@@ -20,7 +20,7 @@ db.open("testStore").then(() => {
     console.error(err);
 });`
 
-# Retrieving data
+## Retrieving data
 `let db = new DB("testDB");
 
 db.open("testStore").then(() => {
