@@ -1,17 +1,22 @@
 ## Creating a database
-`let db = new DB("testDB");`
+```javascript
+let db = new DB("testDB");
+```
 
 
 ## Opening db
-`let db = new DB("testDB");
+```javascript
+let db = new DB("testDB");
 db.open("testStore").then(() => {
 //do stuff
 }).catch(err => {
     console.error(err);
-});`
+});
+```
 
 ## Adding data
-`let db = new DB("testDB");
+```javascript
+let db = new DB("testDB");
 
 db.open("testStore").then(() => {
     db.add("testStore", { id: 1, name: "John Doe", age: 30 }).then(()=> {
@@ -19,10 +24,11 @@ db.open("testStore").then(() => {
     });
 }).catch(err => {
     console.error(err);
-});`
-
+});
+```
 ## Retrieving data
-`let db = new DB("testDB");
+```javascript
+let db = new DB("testDB");
 
 db.open("testStore").then(() => {
     db.add("testStore", { id: 1, name: "John Doe", age: 30 }).then(()=> {
@@ -32,4 +38,5 @@ db.open("testStore").then(() => {
     });
 }).catch(err => {
     console.error(err);
-});`
+});
+```
